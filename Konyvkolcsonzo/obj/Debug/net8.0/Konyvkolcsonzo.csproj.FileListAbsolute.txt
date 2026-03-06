@@ -1,0 +1,8 @@
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\Konyvkolcsonzo\Konyvkolcsonzo\obj\Debug\net8.0\Konyvkolcsonzo.csproj.AssemblyReference.cache
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\Konyvkolcsonzo\Konyvkolcsonzo\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\Konyvkolcsonzo\Konyvkolcsonzo\obj\Debug\net8.0\Konyvkolcsonzo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\Konyvkolcsonzo\Konyvkolcsonzo\obj\Debug\net8.0\Konyvkolcsonzo.AssemblyInfoInputs.cache
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\Konyvkolcsonzo\Konyvkolcsonzo\obj\Debug\net8.0\Konyvkolcsonzo.AssemblyInfo.cs
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\Konyvkolcsonzo\Konyvkolcsonzo\obj\Debug\net8.0\Konyvkolcsonzo.csproj.CoreCompileInputs.cache
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\Konyvkolcsonzo\Konyvkolcsonzo\obj\Debug\net8.0\Konyvkolcsonzo.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\Konyvkolcsonzo\Konyvkolcsonzo\obj\Debug\net8.0\Konyvkolcsonzo.MvcApplicationPartsAssemblyInfo.cache
